@@ -27,7 +27,7 @@ Trạng thái được suy từ `riskScore`. `riskLevel` chỉ là nhãn của A
 Yêu cầu Node.js từ 22.13 và Python 3.10+.
 
 ```powershell
-cd crowdtrust-blockchain
+cd TV2_Blockchain
 npm ci
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r oracle\requirements.txt
@@ -44,6 +44,15 @@ npx hardhat node
 Terminal thứ hai:
 
 ```powershell
+npx hardhat run scripts/deploy.js --network localhost
+```
+
+Khi cần chọn chiến dịch từ bộ TV1, đặt `CROWDTRUST_SEED_IDS` trước khi deploy.
+Script lấy `goal_eth` từ `../TV1_AI/campaigns.csv` nếu có; có thể đổi đường dẫn bằng
+`CROWDTRUST_CAMPAIGNS_CSV`. Ví dụ:
+
+```powershell
+$env:CROWDTRUST_SEED_IDS = "C001,C007,C113,C003,C004"
 npx hardhat run scripts/deploy.js --network localhost
 ```
 

@@ -1,0 +1,54 @@
+{
+  "campaign_id": "C005",
+  "mode": "HYBRID_READ_ONLY_PREVIEW",
+  "before": {
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": []
+  },
+  "after": {
+    "risk_score": 10,
+    "risk_level": "LOW",
+    "suspicious_wallets": []
+  },
+  "csv_transactions": 66,
+  "hybrid_transactions": 68,
+  "new_chain_donations": 2,
+  "fingerprint": "45c1b069f5e489e6a39d92819a172b11254151667ef9196d5f09895cba2e68e7",
+  "donations": [
+    {
+      "tx_hash": "0x02d6d1e9a150a7998fde48961a7c61617c328709b89dc59cbd56cc1ac9f5f49a",
+      "donor": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+      "amount_eth": 14.5,
+      "block_number": 15,
+      "timestamp_utc": "2026-11-29T12:01:11+00:00"
+    },
+    {
+      "tx_hash": "0x3fd8d83007714843f3dca87100d9c66fcadc90e5d945801bee56fbc78a3c9cfc",
+      "donor": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+      "amount_eth": 14.5,
+      "block_number": 16,
+      "timestamp_utc": "2026-11-29T12:01:12+00:00"
+    }
+  ],
+  "chain": {
+    "status": "NORMAL",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "is_scored": true,
+    "withdrawn": true,
+    "escrow_eth": "0",
+    "creator_wallet": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "contract_address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "chain_id": 31337
+  },
+  "warnings": [
+    "CSV creator wallet differs from chain creator; recipient is mapped to the CSV creator for this pilot",
+    "On-chain and CSV timestamps differ by more than 1 day; this is not a validity or accuracy evaluation",
+    "Hybrid input = synthetic CSV plus confirmed Hardhat donations; not chain-only AI"
+  ],
+  "score_changed_by_donation": true,
+  "onchain_needs_update": false,
+  "write_enabled": false,
+  "note": "Preview only. No transaction, CSV edit, model edit, or Oracle update."
+}

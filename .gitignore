@@ -1,0 +1,9 @@
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/artifacts/
+**/cache/
+**/types/
+.env
+TV2_Blockchain/artifacts_export/deployment.json
