@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Crowdfunding Fraud Detection - Shared Schema (T1.2, ban nhap 1)",
+  "description": "Quy chuan du lieu chung cho TV1 (AI), TV2 (Blockchain), TV3 (Frontend). Xem Data Dictionary de biet y nghia tung truong.",
+  "definitions": {
+    "wallet": {
+      "type": "string",
+      "pattern": "^0x[0-9a-fA-F]{8,40}$",
+      "description": "Dia chi vi. Du lieu mo phong dang dung 0x + 8 ky tu; Ganache/MetaMask dung 0x + 40 ky tu. Chap nhan ca hai cho den khi nhom chot."
+    },
+    "campaign_id": {
+      "type": "string",
+      "pattern": "^C[0-9]{3,}$",
+      "description": "Ma chiem dich, vi du C012"
+    },
+    "Campaign": {
+      "type": "object",
+      "required": ["campaign_id", "creator_wallet", "goal_eth", "start_time", "end_time", "creator_prev_failed"],
+      "additionalProperties": false,
+      "properties": {
+        "campaign_id": { "$ref": "#/definitions/campaign_id" },
+        "creator_wallet": { "$ref": "#/definitions/wallet" },
+        "goal_eth": { "type": "number", "exclusiveMinimum": 0 },
+        "start_time": { "type": "string", "format": "date-time" },
+        "end_time": { "type": "string", "format": "date-time" },
+        "creator_prev_failed": { "type": "integer", "minimum": 0 },
+        "scenario": {
+          "type": "string",
+          "enum": ["clean", "wash_trading", "scammer"],
+          "description": "Chi huan luyen, khong gui cho TV2/TV3"
+        },
+        "is_fraud": {
+          "type": "integer",
+          "enum": [0, 1],
+          "description": "Chi huan luyen, khong gui cho TV2/TV3"
+        }
+      }
+    },
+    "Transaction": {
+      "type": "object",
+      "required": ["tx_id", "timestamp", "from_wallet", "to_wallet", "amount_eth", "campaign_id", "tx_type"],
+      "additionalProperties": false,
+      "properties": {
+        "tx_id": { "type": "string", "pattern": "^TX[0-9]{5,}$" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "from_wallet": { "$ref": "#/definitions/wallet" },
+        "to_wallet": { "$ref": "#/definitions/wallet" },
+        "amount_eth": { "type": "number", "exclusiveMinimum": 0 },
+        "campaign_id": { "$ref": "#/definitions/campaign_id" },
+        "tx_type": { "type": "string", "enum": ["donate", "transfer"] },
+        "scenario": { "type": "string", "enum": ["clean", "wash_trading", "scammer"] },
+        "is_fraud": { "type": "integer", "enum": [0, 1] }
+      }
+    },
+    "RiskScore": {
+      "type": "object",
+      "required": ["campaign_id", "risk_score", "risk_level", "suspicious_wallets", "computed_at", "action"],
+      "additionalProperties": false,
+      "properties": {
+        "campaign_id": { "$ref": "#/definitions/campaign_id" },
+        "risk_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "risk_level": { "type": "string", "enum": ["LOW", "MEDIUM", "HIGH"], "description": "LOW 0-40, MEDIUM 41-80, HIGH 81-100 (HIGH = khoa rut tien)" },
+        "suspicious_wallets": { "type": "array", "items": { "$ref": "#/definitions/wallet" } },
+        "computed_at": { "type": "string", "format": "date-time" },
+        "action": { "type": "string", "enum": ["OK", "KYC", "FREEZE"], "description": "OK 0-50, KYC 51-80 (yêu cầu xác minh), FREEZE 81-100 (khóa rút tiền)" }
+      }
+    },
+    "Graph": {
+      "type": "object",
+      "required": ["campaign_id", "nodes", "edges"],
+      "additionalProperties": false,
+      "properties": {
+        "campaign_id": { "$ref": "#/definitions/campaign_id" },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "label", "group"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/definitions/wallet" },
+              "label": { "type": "string" },
+              "group": { "type": "string", "enum": ["creator", "donor", "suspect", "blacklisted"] }
+            }
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["from", "to", "amount_eth", "tx_count"],
+            "additionalProperties": false,
+            "properties": {
+              "from": { "$ref": "#/definitions/wallet" },
+              "to": { "$ref": "#/definitions/wallet" },
+              "amount_eth": { "type": "number", "minimum": 0 },
+              "tx_count": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

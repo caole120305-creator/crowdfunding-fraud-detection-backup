@@ -1,0 +1,3168 @@
+[
+  {
+    "campaign_id": "C001",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C002",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x5dd4b926",
+      "0x82adcf49",
+      "0xe11f6e7d"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C003",
+    "risk_score": 82,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0xbcabba56",
+      "0xc479e9e5",
+      "0xd98c25a5",
+      "0xde36d0e0",
+      "0xf1741811",
+      "0xf5eb866b"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C004",
+    "risk_score": 97,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C005",
+    "risk_score": 10,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C006",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x89b96213"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C007",
+    "risk_score": 56,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x4d22592f",
+      "0x50b966bd",
+      "0x71f1c8e9",
+      "0xd3e93cb8",
+      "0xe8fb3147",
+      "0xeeb07d93"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C008",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x2ff98564",
+      "0x48b1cf0c",
+      "0x77f48137",
+      "0x79d1b85c",
+      "0x831f902f",
+      "0x98c09dc7",
+      "0xa80e2fb1",
+      "0xc29412d2",
+      "0xd5a763b3",
+      "0xdf346725",
+      "0xf4570fc4"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C009",
+    "risk_score": 39,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C010",
+    "risk_score": 62,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x0954a476",
+      "0x6631428a",
+      "0xab0bec77",
+      "0xb19af27e",
+      "0xb9b28891"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C011",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x11a45ed0",
+      "0xfef95b6c"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C012",
+    "risk_score": 5,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x9e9efea7",
+      "0xcf5e4b6b"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C013",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x9ec2ebb9",
+      "0xd4c23d66"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C014",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C015",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C016",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C017",
+    "risk_score": 40,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x2d291e70",
+      "0x320be197"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C018",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C019",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x20380496",
+      "0x32f05ffa",
+      "0x669718c9",
+      "0x8b2c61a9",
+      "0xb078b198",
+      "0xf6e7063f"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C020",
+    "risk_score": 3,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C021",
+    "risk_score": 98,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x47eb90b5",
+      "0xc8bcc939"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C022",
+    "risk_score": 18,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C023",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xade1cd2d"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C024",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C025",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x084978c2",
+      "0x10ed365d",
+      "0x2b61b080",
+      "0x40c1ed81",
+      "0x410a0ca1",
+      "0x44124b7b",
+      "0x6aeb6175",
+      "0x7040ec68",
+      "0x98575abb",
+      "0xa6e2743f",
+      "0xcdb93aac"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C026",
+    "risk_score": 94,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C027",
+    "risk_score": 42,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x5c204b9a",
+      "0x6eeaa3d8",
+      "0xa49d1972",
+      "0xa53d2531",
+      "0xcbc605bd",
+      "0xec81624a"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C028",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C029",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x06e70dcc",
+      "0x1a05d618",
+      "0x28f8bd3e",
+      "0x2b9860c5",
+      "0x39238d35",
+      "0x459d5d1d",
+      "0x5f6539ae",
+      "0x8509778e",
+      "0xa78187ff",
+      "0xb0ad8809",
+      "0xc6a4a756"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C030",
+    "risk_score": 84,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x188d1398",
+      "0x1d7daa34"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C031",
+    "risk_score": 87,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x31bcec2c"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C032",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x17e4bbc9",
+      "0x2f424d98",
+      "0x3c165685",
+      "0x7f33cffb",
+      "0x990a65a8",
+      "0xb7682c59",
+      "0xd355e347",
+      "0xebe35067",
+      "0xfecf8158"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C033",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C034",
+    "risk_score": 21,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C035",
+    "risk_score": 80,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0xff1dc9ec"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C036",
+    "risk_score": 94,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x2e5f2b3b",
+      "0x4bd94394",
+      "0x6a4679e9",
+      "0x85624db5",
+      "0x8925e762",
+      "0xa1c23631",
+      "0xac07ba79",
+      "0xc1edb59e",
+      "0xfb6ae3b6",
+      "0xfc43d2bc"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C037",
+    "risk_score": 70,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x1d7daa34",
+      "0x320be197",
+      "0x47eb90b5"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C038",
+    "risk_score": 82,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x0070ebc5",
+      "0x277d6e1d",
+      "0x3f5b41b0",
+      "0x3fd85ab2",
+      "0xd1e74789",
+      "0xe9fe2371",
+      "0xf29e4ac4",
+      "0xfc7acf57"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C039",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C040",
+    "risk_score": 90,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0xa9bd9a5a",
+      "0xcdf08755",
+      "0xdf1ab565"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C041",
+    "risk_score": 64,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C042",
+    "risk_score": 97,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x13c73df8",
+      "0x28bbef77",
+      "0x611ed5cf",
+      "0x66e36089",
+      "0x6cf5b508",
+      "0x87090b0b",
+      "0x8f4d395c",
+      "0xabf9ff16",
+      "0xc7a9197c",
+      "0xca2c9f66",
+      "0xd3c8d337",
+      "0xd5cb3e62",
+      "0xe26934e1"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C043",
+    "risk_score": 41,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x10d185b6",
+      "0x19ee3047",
+      "0x72bbc441",
+      "0xabba8e58",
+      "0xb4a63756",
+      "0xbf66bf91"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C044",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x15a5fb8b",
+      "0x26853cea",
+      "0x2abe53ee",
+      "0x4e874a53",
+      "0x6a0bcdc2",
+      "0x8648e597",
+      "0xf333df4e",
+      "0xf5865e1c",
+      "0xf9b86540"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C045",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x2b2237fc"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C046",
+    "risk_score": 21,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C047",
+    "risk_score": 9,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xc2f52b83",
+      "0xd24fd861",
+      "0xe537fead"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C048",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x0c789792",
+      "0xbff41157",
+      "0xe1b88887"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C049",
+    "risk_score": 32,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C050",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C051",
+    "risk_score": 28,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x73ea77ef",
+      "0xaffe290f",
+      "0xb4fc1c5e"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C052",
+    "risk_score": 13,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C053",
+    "risk_score": 1,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x4158d958",
+      "0x59e5eb5a",
+      "0xc7572cdb"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C054",
+    "risk_score": 93,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C055",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x5ff03baa",
+      "0x86a63464",
+      "0x8f74708f"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C056",
+    "risk_score": 23,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x1af2b875",
+      "0x58ad6bea",
+      "0x72bbc441",
+      "0x7ee29848",
+      "0xac7b1c84",
+      "0xc54d6254"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C057",
+    "risk_score": 22,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C058",
+    "risk_score": 93,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x087fc7c5",
+      "0x1dbff10c",
+      "0x3c95c20d",
+      "0x813f97f1",
+      "0x86f70c86",
+      "0x8d69a47f",
+      "0xcf840469"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C059",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C060",
+    "risk_score": 28,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x133e5eee",
+      "0x4e2197f6",
+      "0x54c4389b",
+      "0x7b0d3833",
+      "0x7d327584",
+      "0x88c32898",
+      "0x88cc2ba2",
+      "0xbf90454f",
+      "0xe21397a1",
+      "0xf5ca0172"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C061",
+    "risk_score": 16,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x717a70ed",
+      "0xa6e1acb2",
+      "0xc3b5c6c6",
+      "0xc408b9f4",
+      "0xc8caec6e"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C062",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x09ec6861",
+      "0x2f086b43",
+      "0x4598eea8",
+      "0x49b823d6",
+      "0x8c793b94",
+      "0xb15bf9ff",
+      "0xcbc5015a",
+      "0xd31c31a1"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C063",
+    "risk_score": 42,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x00c478b3",
+      "0x2d5beb22",
+      "0x3178b1e5",
+      "0x4cefd682",
+      "0x4ff7768f",
+      "0x58b1fa90",
+      "0x5c6292c0",
+      "0x91741bfa",
+      "0xa3106053",
+      "0xb0c11c40",
+      "0xcb7c47c9",
+      "0xd4abcb35",
+      "0xfc7874eb",
+      "0xfff2da20"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C064",
+    "risk_score": 35,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x10d2fbe1",
+      "0x25638346",
+      "0x91b083c9",
+      "0xa5ab8705",
+      "0xce463491",
+      "0xcfe761a9",
+      "0xd0f356ea",
+      "0xe43e3b45"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C065",
+    "risk_score": 68,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x42934b46",
+      "0x434e4014",
+      "0x7e415ebb",
+      "0x8dfa1156",
+      "0xf751e903"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C066",
+    "risk_score": 30,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x8bd7dc3e"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C067",
+    "risk_score": 33,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x09c2485f",
+      "0x7e46e780",
+      "0x9e9efea7",
+      "0xac1671f6"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C068",
+    "risk_score": 49,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x1a75f4ed",
+      "0x1dc4ca68",
+      "0x3d90f8e4",
+      "0x3f4b4752",
+      "0x715c7341",
+      "0x8b9542c0",
+      "0xa3240fe1",
+      "0xb86d679c",
+      "0xb9705fe7",
+      "0xc47fabc9",
+      "0xc5173db2",
+      "0xf765b4bb"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C069",
+    "risk_score": 51,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C070",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0xf11e3b41"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C071",
+    "risk_score": 88,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x83738316"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C072",
+    "risk_score": 38,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C073",
+    "risk_score": 78,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C074",
+    "risk_score": 56,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C075",
+    "risk_score": 82,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x171ae6f7",
+      "0x2ba15c78",
+      "0x3e78be0c",
+      "0x6ed9b5eb",
+      "0x817c11d5",
+      "0x92480d39",
+      "0x9fca939c",
+      "0xa07acaa7",
+      "0xaacee839",
+      "0xb157d184",
+      "0xb4e17931",
+      "0xc12c24a9"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C076",
+    "risk_score": 13,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C077",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x9e9efea7",
+      "0xb119620a",
+      "0xf1cf5071"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C078",
+    "risk_score": 91,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x0d4ae424",
+      "0x58324c3d",
+      "0x912f012f",
+      "0xa9bbffdc",
+      "0xaf58e2c2"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C079",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xec4508ed"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C080",
+    "risk_score": 3,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C081",
+    "risk_score": 15,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x70df2afb",
+      "0x90c16ef4",
+      "0x9e9efea7"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C082",
+    "risk_score": 83,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C083",
+    "risk_score": 92,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x3bd3cf4d",
+      "0x3f07a450",
+      "0x417632a1",
+      "0x48d9e84b",
+      "0x7ff2e471",
+      "0xa73bf1a8",
+      "0xbb95ac8f",
+      "0xc2e01f09",
+      "0xe7728d7b",
+      "0xea7394e9",
+      "0xf6fc34b9"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C084",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x081690bf",
+      "0x098d33de",
+      "0x1847bf96",
+      "0x27b5d39e",
+      "0x3f6cf6fd",
+      "0x7a5f29c2",
+      "0x7f21cde5",
+      "0x9c1dc918",
+      "0x9f31c114",
+      "0xa4729419",
+      "0xaa731988",
+      "0xd830005e",
+      "0xf318fefb"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C085",
+    "risk_score": 57,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C086",
+    "risk_score": 97,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x0a8f39ca",
+      "0x2788e17f",
+      "0x2b34d427",
+      "0x551fcc18",
+      "0x59f37207",
+      "0x85145e04",
+      "0x99d6cd22",
+      "0xd5825d38",
+      "0xeaaa8e8a",
+      "0xeb820826"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C087",
+    "risk_score": 57,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x11c47aa0",
+      "0x7ca8c119",
+      "0xb98f101b",
+      "0xc1040fe5",
+      "0xcaa0e434"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C088",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C089",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C090",
+    "risk_score": 21,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C091",
+    "risk_score": 10,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x77fae342"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C092",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C093",
+    "risk_score": 24,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xc67571cc"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C094",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C095",
+    "risk_score": 20,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C096",
+    "risk_score": 7,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C097",
+    "risk_score": 7,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C098",
+    "risk_score": 44,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0xa34a73c8",
+      "0xf9b629a5",
+      "0xfaed5bab"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C099",
+    "risk_score": 94,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x1a8d5238",
+      "0x32d1ed0e",
+      "0x43b3a19d",
+      "0x54e96fe8",
+      "0x57797834",
+      "0x6757b590",
+      "0x73e76485",
+      "0x7f2b9a95",
+      "0x7ff6d30d",
+      "0x892199f6",
+      "0xcfac0c63",
+      "0xdb2994bb"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C100",
+    "risk_score": 20,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C101",
+    "risk_score": 32,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x3b43bb45",
+      "0x4525bb5f",
+      "0x47157fae",
+      "0x5b8fcc6e",
+      "0x67162b79",
+      "0x80ff57de",
+      "0x83907986",
+      "0xdec777c5"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C102",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x292dbb75",
+      "0x2a8f0aaf",
+      "0x5f9a9fdd",
+      "0x64068512",
+      "0xd16d7d5d",
+      "0xd3e70b97",
+      "0xe997d8c1"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C103",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C104",
+    "risk_score": 26,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x10569865",
+      "0x42d85a4c",
+      "0x7803587b",
+      "0x9989e2e9",
+      "0xac916525"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C105",
+    "risk_score": 94,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x188d1398",
+      "0x47eb90b5",
+      "0x7e46e780"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C106",
+    "risk_score": 89,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x3d15c2f3",
+      "0x5219af41",
+      "0x5e5ee8a2",
+      "0x67cba5da",
+      "0xaac9e4e0",
+      "0xd07543cc"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C107",
+    "risk_score": 13,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x0ab991d4",
+      "0x9e9efea7"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C108",
+    "risk_score": 18,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x0206790b"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C109",
+    "risk_score": 98,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C110",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x17e611cf",
+      "0x1ca0d0eb",
+      "0x37a0b3db",
+      "0x408db181",
+      "0x670dfcd8",
+      "0x90e67342",
+      "0xa4aad221",
+      "0xa8d84b60",
+      "0xa9659c0a",
+      "0xb5fe1f38",
+      "0xbb660772",
+      "0xfbed232c"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C111",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C112",
+    "risk_score": 69,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C113",
+    "risk_score": 22,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x23dfaf6c",
+      "0xdd150bd1",
+      "0xe4b188a9"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C114",
+    "risk_score": 58,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x669718c9",
+      "0x7e46e780"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C115",
+    "risk_score": 98,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x22500d4e",
+      "0x5910c468",
+      "0x669718c9",
+      "0x7ccbe524",
+      "0x9d0964d4",
+      "0x9d479678",
+      "0xbfe40dc3"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C116",
+    "risk_score": 40,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x04fe410d",
+      "0xfecf8158"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C117",
+    "risk_score": 19,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x091d7164",
+      "0x10d185b6",
+      "0x1f423b40",
+      "0x28c37220",
+      "0x57ffbb0b",
+      "0x8be1d4c4",
+      "0xb51c5572",
+      "0xbff41157",
+      "0xcb4ccbc8"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C118",
+    "risk_score": 98,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x2fa6ead7",
+      "0x8cf9ae01",
+      "0x9f1f35c2",
+      "0xc5bd59de",
+      "0xc716d682",
+      "0xd6f08ec9",
+      "0xeb52f972"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C119",
+    "risk_score": 44,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0xc8bcc939"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C120",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x147faa24"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C121",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x4204745f",
+      "0x4c8e12e3",
+      "0x9828fb2d"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C122",
+    "risk_score": 82,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0xa7d02e95",
+      "0xb13d26b8",
+      "0xb2f41442"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C123",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C124",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x1afc193b",
+      "0x2743e539",
+      "0x2c004423",
+      "0x2c619a81",
+      "0x2f4b3c56",
+      "0x337607fe",
+      "0x404cc7d9",
+      "0x5e91ee49",
+      "0x6272d3ff",
+      "0x6b8b0ca6",
+      "0xe937c6ee",
+      "0xfecf8158"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C125",
+    "risk_score": 15,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C126",
+    "risk_score": 25,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C127",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C128",
+    "risk_score": 79,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C129",
+    "risk_score": 10,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x03401675",
+      "0x28903226"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C130",
+    "risk_score": 9,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C131",
+    "risk_score": 78,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x320be197",
+      "0x669718c9"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C132",
+    "risk_score": 88,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x017a9c80",
+      "0x0612c6e6",
+      "0x11962a99",
+      "0x592071ff",
+      "0x7db03015",
+      "0xa634092a",
+      "0xc0505cb1",
+      "0xd0dd1df1",
+      "0xd6a894bf",
+      "0xda5ed328",
+      "0xe505cd92"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C133",
+    "risk_score": 9,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xd10edaa1"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C134",
+    "risk_score": 98,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x0ba3fbcc",
+      "0x0d6c7bff",
+      "0x26beb2b8",
+      "0x36988995",
+      "0x3c5a27b2",
+      "0x4b0f2457",
+      "0x4cd792ec",
+      "0x57d87e5d",
+      "0x6dd09658",
+      "0xb1dd5055",
+      "0xb47bee8e",
+      "0xeaa241df"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C135",
+    "risk_score": 65,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x12b0e51e"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C136",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C137",
+    "risk_score": 78,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x12c26027",
+      "0x1de67d0c",
+      "0x225dd063",
+      "0x781e4cf5"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C138",
+    "risk_score": 20,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x116dcb0b",
+      "0xa9e1a100",
+      "0xb2aa8143",
+      "0xc9fb128f",
+      "0xe6e009fd"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C139",
+    "risk_score": 16,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x1a10d359",
+      "0x3243009e"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C140",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C141",
+    "risk_score": 86,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C142",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C143",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x097d71ed",
+      "0xdd7f57a2"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C144",
+    "risk_score": 86,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x7e46e780"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C145",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x909e1845",
+      "0xade1cd2d"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C146",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C147",
+    "risk_score": 52,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x06eceaa8",
+      "0x364ea34a",
+      "0x3da5ed10",
+      "0x4984f132",
+      "0x4aefbe95",
+      "0x8a2a96bc",
+      "0x98bb3087",
+      "0xab013998",
+      "0xb2cf4b30",
+      "0xb8a9ec65",
+      "0xfb38040e"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C148",
+    "risk_score": 47,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0xf1cf5071"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C149",
+    "risk_score": 34,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C150",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x4246551d",
+      "0x5e41b5a9",
+      "0x64aa13ea"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C151",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x1596b8b1",
+      "0xccd7057b"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C152",
+    "risk_score": 18,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x687c2e90",
+      "0xcb161daa"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C153",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x47eb90b5",
+      "0x4cee8891",
+      "0x63b19b10",
+      "0x7b7c2029",
+      "0x862c6df1",
+      "0x923eedce"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C154",
+    "risk_score": 55,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x221a28cf",
+      "0x46f277f7",
+      "0x64626f68",
+      "0x6e80296a",
+      "0xaae0fbba",
+      "0xd518f91a",
+      "0xe6f9a9e7",
+      "0xe9672875"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C155",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C156",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x1bd75571",
+      "0x3cae60ae",
+      "0x3cb4b678",
+      "0x677226ba",
+      "0x75f4014a",
+      "0x7b33456c",
+      "0x9f05c0ef",
+      "0xa98c289d",
+      "0xed982f77"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C157",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C158",
+    "risk_score": 15,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C159",
+    "risk_score": 26,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x232d34c1",
+      "0x65d132c1",
+      "0x71307745",
+      "0x73ea77ef",
+      "0xa739bcbd",
+      "0xbf21796a",
+      "0xc408b9f4",
+      "0xce46c830",
+      "0xe9b26bff"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C160",
+    "risk_score": 90,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C161",
+    "risk_score": 86,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x188d1398",
+      "0xc8bcc939"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C162",
+    "risk_score": 18,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x04fe410d",
+      "0x585ebd62"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C163",
+    "risk_score": 89,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x0597e194",
+      "0x3bf9e356",
+      "0x42698534",
+      "0x58dce15e",
+      "0x643b9bbb",
+      "0x6de683a2",
+      "0x78cbd786",
+      "0x9a6aabb5",
+      "0x9b484fbc",
+      "0xa9826d40",
+      "0xe75af0b0",
+      "0xebebdf89"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C164",
+    "risk_score": 43,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x08a2c357",
+      "0x0dd8e7e6",
+      "0x21194c17",
+      "0x321faa22",
+      "0x6d79bb36",
+      "0xc186f69d",
+      "0xc7f3a7fd",
+      "0xd7205108",
+      "0xeca4c4ae"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C165",
+    "risk_score": 94,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0xb94d93fd",
+      "0xbf2896c9",
+      "0xe6149ad8"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C166",
+    "risk_score": 52,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C167",
+    "risk_score": 28,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x4d7a1157",
+      "0xcb9676b1",
+      "0xfecf8158"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C168",
+    "risk_score": 57,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C169",
+    "risk_score": 14,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C170",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C171",
+    "risk_score": 86,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x16b95203",
+      "0x416a8f7f",
+      "0x6ee31665",
+      "0x7082f0da",
+      "0x7cb51da6",
+      "0x9d167e40",
+      "0xc67e0783",
+      "0xd4343a93",
+      "0xe2d7fde2",
+      "0xf37ffb8d"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C172",
+    "risk_score": 40,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xfecf8158"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C173",
+    "risk_score": 3,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C174",
+    "risk_score": 99,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x0d46c36c",
+      "0x1225fa52",
+      "0x30aef950",
+      "0x42ff7731",
+      "0x7d39e449",
+      "0xbd6e02d6",
+      "0xe5f031ac",
+      "0xeb6810bc",
+      "0xf7ad2586"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C175",
+    "risk_score": 50,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C176",
+    "risk_score": 86,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x320be197"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C177",
+    "risk_score": 80,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C178",
+    "risk_score": 15,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C179",
+    "risk_score": 24,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x4a292162"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C180",
+    "risk_score": 90,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x2c0e021a",
+      "0x465dc508",
+      "0xb7ba4f56"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C181",
+    "risk_score": 67,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x4d7a1157",
+      "0x90c16ef4",
+      "0x9456b18b",
+      "0xe11f6e7d"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C182",
+    "risk_score": 91,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C183",
+    "risk_score": 94,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x12372935",
+      "0x1ae7dac7",
+      "0x323690f1",
+      "0x4518e194",
+      "0x4931047b",
+      "0x497d5621",
+      "0x9a5ddf57",
+      "0xbc0d3f6f",
+      "0xe9f23e5d",
+      "0xf78dac87",
+      "0xfb11752d"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C184",
+    "risk_score": 3,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C185",
+    "risk_score": 90,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x1d7daa34"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C186",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C187",
+    "risk_score": 92,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x4bc2d68c",
+      "0x4da42c8f",
+      "0xa9af899e",
+      "0xe07c55c7",
+      "0xe691c986"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C188",
+    "risk_score": 57,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x29e90061",
+      "0x3db8b0d8",
+      "0x9d647244",
+      "0xbfb0e9df",
+      "0xe2610f20",
+      "0xfe2fc0b7",
+      "0xfecf8158"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C189",
+    "risk_score": 1,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C190",
+    "risk_score": 16,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C191",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C192",
+    "risk_score": 3,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x81f249f4"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C193",
+    "risk_score": 93,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x4a83bee6",
+      "0x4caeba69",
+      "0x52408442",
+      "0x6cce63dd",
+      "0x6e895bfd",
+      "0xa83ce97d",
+      "0xc8ed2912",
+      "0xdef87b85",
+      "0xe30c2607"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C194",
+    "risk_score": 68,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C195",
+    "risk_score": 22,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x259c04e6",
+      "0x43413270",
+      "0x6ac86984",
+      "0x912f7dda",
+      "0xa699bf6f",
+      "0xaf9d660e",
+      "0xb67e99f7",
+      "0xcc76a829",
+      "0xe28c8f2d"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C196",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x0206790b",
+      "0x4243ac41",
+      "0x973cf7e9"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C197",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C198",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C199",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C200",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C201",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C202",
+    "risk_score": 74,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C203",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xf5945997"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C204",
+    "risk_score": 78,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x49025b7b",
+      "0xf5ec8d54"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C205",
+    "risk_score": 91,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x7a85a08f"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C206",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C207",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x05b066c7",
+      "0x0fc929b4",
+      "0x1fee4871",
+      "0x4836edc9",
+      "0x62ad0625",
+      "0x7889920c",
+      "0x78e9dc7d",
+      "0x7b47bc64",
+      "0x8359d35e",
+      "0x8ca92da7",
+      "0x91de2a3b",
+      "0xb380bf74"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C208",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C209",
+    "risk_score": 26,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x05083830",
+      "0x2021adb2",
+      "0x2b5c5e5e",
+      "0x77e559ab",
+      "0xa242717c",
+      "0xbbb98fb0",
+      "0xf4c8f647"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C210",
+    "risk_score": 28,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x6ec60101",
+      "0xc2d87ac0",
+      "0xd609b138",
+      "0xf8b5856c"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C211",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C212",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x320be197"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C213",
+    "risk_score": 86,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C214",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xac916525",
+      "0xaeb4cda1"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C215",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C216",
+    "risk_score": 38,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x5aa09563",
+      "0xa9b00f1f",
+      "0xd17a4bda"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C217",
+    "risk_score": 90,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x1e513b65",
+      "0x589c7345",
+      "0x83e83afb",
+      "0xcd9cc56a",
+      "0xe93539ec"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C218",
+    "risk_score": 53,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C219",
+    "risk_score": 49,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C220",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x21184fb1",
+      "0x2723e357",
+      "0xb0ad3f88"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C221",
+    "risk_score": 1,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C222",
+    "risk_score": 100,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x10873801",
+      "0x47ba7835",
+      "0x47eb90b5",
+      "0x5b400224",
+      "0x993c2a28",
+      "0xa68330d0",
+      "0xab384770",
+      "0xb682b00b",
+      "0xd194e229",
+      "0xd2da38ec",
+      "0xedcd4d0e"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C223",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C224",
+    "risk_score": 91,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x05f79c04",
+      "0x0b0b8cb3",
+      "0x58c5058b",
+      "0x7a67ee9b",
+      "0x8dbcb5a6",
+      "0x8e79418e",
+      "0xa3ce86af",
+      "0xb206d48d",
+      "0xda2ce4eb",
+      "0xe558a2ae",
+      "0xf59a984b"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C225",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C226",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C227",
+    "risk_score": 3,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C228",
+    "risk_score": 28,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C229",
+    "risk_score": 82,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C230",
+    "risk_score": 62,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x188d1398",
+      "0x320be197",
+      "0x71a7a655",
+      "0x8fc45bd5",
+      "0xc119c8e1"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C231",
+    "risk_score": 59,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x10239695",
+      "0x32d156e5",
+      "0x662be0bf",
+      "0xc0d9cfe0"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C232",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C233",
+    "risk_score": 86,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C234",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C235",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C236",
+    "risk_score": 40,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C237",
+    "risk_score": 82,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x320be197",
+      "0x453d531d",
+      "0xa36cf60d",
+      "0xc8bcc939",
+      "0xdeca9262"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C238",
+    "risk_score": 94,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x00501618",
+      "0x00a25b8f",
+      "0x0edd510f",
+      "0x1f9a6111",
+      "0x2ca9a878",
+      "0x46a957e1",
+      "0x6ab870af",
+      "0xb6af00d0"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C239",
+    "risk_score": 40,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x07ee8fe7",
+      "0x20bd9139",
+      "0x25a09926",
+      "0x6d0e3cc2",
+      "0x9198357f",
+      "0x9e79ce24",
+      "0x9f801aca",
+      "0x9f83e40f",
+      "0xa25f4f4d",
+      "0xa73a6fdb",
+      "0xa8a65807",
+      "0xbb43054a",
+      "0xd0302afd",
+      "0xd5695cce"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C240",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C241",
+    "risk_score": 24,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C242",
+    "risk_score": 84,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x01a0b1b3",
+      "0x0f64016c",
+      "0x13ca1db4",
+      "0x25f37047",
+      "0x2e0d64ff",
+      "0x93933f4d",
+      "0x9b503d78",
+      "0xdedc9b8f",
+      "0xe044f233",
+      "0xebd6249c",
+      "0xf21b15a5"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C243",
+    "risk_score": 90,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x188d1398"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C244",
+    "risk_score": 70,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x04a5f57a",
+      "0x1fdbf308",
+      "0x41e76101",
+      "0x745fc330",
+      "0xddae3b55",
+      "0xdf3c1057"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C245",
+    "risk_score": 88,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x22a54578",
+      "0xb27ff219",
+      "0xb6156e32"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C246",
+    "risk_score": 15,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x858b1912",
+      "0x90c16ef4"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C247",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x6aa3fc41"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C248",
+    "risk_score": 14,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C249",
+    "risk_score": 38,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x12e4c729",
+      "0x3b2337d7",
+      "0x3c54c019",
+      "0x9665a01b",
+      "0xcc163c86"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C250",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C251",
+    "risk_score": 10,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x1527d1fc",
+      "0xc0af4017",
+      "0xe5717f46"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C252",
+    "risk_score": 78,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x0350aeb9",
+      "0x0a534db9",
+      "0x422e42e4"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C253",
+    "risk_score": 98,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x430f9bb7",
+      "0x513adea3",
+      "0x604e1d73",
+      "0x75384943",
+      "0x7cd717af",
+      "0x92ba1da1",
+      "0x95da249a",
+      "0xc8bcc939",
+      "0xfc1669d8",
+      "0xfeacf048"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C254",
+    "risk_score": 72,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x83028d48",
+      "0xf5c08f1d",
+      "0xf752363a"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C255",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x0c0f711f",
+      "0x255147e7",
+      "0x3c45edac",
+      "0xd6f94e09",
+      "0xea9bc02f"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C256",
+    "risk_score": 46,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C257",
+    "risk_score": 98,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x26350066",
+      "0x28e75b8f",
+      "0x3937a361",
+      "0x3d29a219",
+      "0x406ad545",
+      "0x4c818274",
+      "0x7075f865",
+      "0x7a710472",
+      "0x80391120",
+      "0x92947bee",
+      "0xc62ff9c8"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C258",
+    "risk_score": 72,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C259",
+    "risk_score": 96,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x7e46e780"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C260",
+    "risk_score": 11,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C261",
+    "risk_score": 88,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x003fe29a",
+      "0x11306fd9",
+      "0x12161a80",
+      "0x1de9228a",
+      "0x21172c02",
+      "0x5a73d663",
+      "0x81f3da51",
+      "0xc79284ec"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C262",
+    "risk_score": 97,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x5a0b2a28",
+      "0x93b097c1",
+      "0x957cd025",
+      "0x974d4d9c",
+      "0xbd3d5da9",
+      "0xff703422"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C263",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C264",
+    "risk_score": 41,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x188d1398",
+      "0x755e1155",
+      "0xce6d3699"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C265",
+    "risk_score": 90,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x0883fa97",
+      "0x23fc0417",
+      "0x5a868884",
+      "0x5e8b9642",
+      "0x6fa9dfd8",
+      "0xd1fbd2b3",
+      "0xd3de5735",
+      "0xf6fc5759",
+      "0xf9e4a6cb"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C266",
+    "risk_score": 79,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x08d238f2",
+      "0x6ff0b3e5",
+      "0xcbdf4ad0",
+      "0xdc797bc6"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C267",
+    "risk_score": 75,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x12450a02",
+      "0x23506b6e",
+      "0x245d6808",
+      "0x2e4c5a74",
+      "0x92a3a31e",
+      "0x97be9094",
+      "0x990d4652",
+      "0x9dc9280d",
+      "0x9f29c716",
+      "0xa20bd9f3",
+      "0xc4256ebf",
+      "0xcc448c98",
+      "0xd651feed"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C268",
+    "risk_score": 16,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C269",
+    "risk_score": 84,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x13cf702e",
+      "0x20984758",
+      "0x5937fe11",
+      "0x72e8e07e",
+      "0x7d21acb2",
+      "0x9c31e45e",
+      "0xbcca3a1b",
+      "0xc151071f"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C270",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C271",
+    "risk_score": 7,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x11a45482",
+      "0x70136141"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C272",
+    "risk_score": 50,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x669718c9",
+      "0x7e46e780"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C273",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x2f989da8",
+      "0x33ccce91",
+      "0x8d427c50"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C274",
+    "risk_score": 53,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x540f924d",
+      "0xb5ae1139",
+      "0xc01d20db",
+      "0xf0498226"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C275",
+    "risk_score": 27,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x72475f33",
+      "0xb0ad3f88",
+      "0xc18f3eaf",
+      "0xfd39b0d7"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C276",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0xb068e5b4",
+      "0xbd8efefa"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C277",
+    "risk_score": 36,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x2ca6fcb8",
+      "0xba87fd52",
+      "0xcda44d55"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C278",
+    "risk_score": 16,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C279",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C280",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C281",
+    "risk_score": 44,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x10f851cd",
+      "0x17ed9ff9",
+      "0x1fd1a331",
+      "0x337b7b9f",
+      "0x83df251f",
+      "0xa93eafcb",
+      "0xbfe6a4d8",
+      "0xcbfb4466"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C282",
+    "risk_score": 0,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C283",
+    "risk_score": 30,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C284",
+    "risk_score": 2,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C285",
+    "risk_score": 6,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x4246551d",
+      "0x7ce83b3b",
+      "0x8d427c50"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C286",
+    "risk_score": 4,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C287",
+    "risk_score": 10,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C288",
+    "risk_score": 14,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x5451f9c2"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C289",
+    "risk_score": 5,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C290",
+    "risk_score": 8,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C291",
+    "risk_score": 10,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C292",
+    "risk_score": 94,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [
+      "0x02836305",
+      "0x0e60f3ae",
+      "0x1bbdebbc",
+      "0x84bf1210",
+      "0x9cf1091e",
+      "0x9eb921db",
+      "0xa32038b3",
+      "0xcc042a2e",
+      "0xed4fe9ef",
+      "0xfe20b6d1"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C293",
+    "risk_score": 78,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x1f2f7fd3"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C294",
+    "risk_score": 12,
+    "risk_level": "LOW",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C295",
+    "risk_score": 65,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x320be197",
+      "0x47eb90b5",
+      "0x75596b65"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C296",
+    "risk_score": 92,
+    "risk_level": "HIGH",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C297",
+    "risk_score": 67,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C298",
+    "risk_score": 27,
+    "risk_level": "LOW",
+    "suspicious_wallets": [
+      "0x098f1531",
+      "0x5bbcd513",
+      "0x746df722",
+      "0x88a4c87e",
+      "0xc4b185e5",
+      "0xc9ff49ef"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C299",
+    "risk_score": 65,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [
+      "0x1101e4dd",
+      "0x14022c32",
+      "0x2f335366",
+      "0x84293d97",
+      "0x8cce426d",
+      "0xc36b4772",
+      "0xd47eb472",
+      "0xdd7e7378",
+      "0xeeeb73bd"
+    ],
+    "computed_at": "2026-11-27T02:12:41"
+  },
+  {
+    "campaign_id": "C300",
+    "risk_score": 53,
+    "risk_level": "MEDIUM",
+    "suspicious_wallets": [],
+    "computed_at": "2026-11-27T02:12:41"
+  }
+]
