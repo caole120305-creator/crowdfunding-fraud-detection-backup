@@ -1,0 +1,125 @@
+[
+  {
+    "campaign_id": "C005",
+    "scenario": "clean",
+    "cv_score": 10,
+    "api_score": 2,
+    "status": "NORMAL",
+    "goal_wei": 29000000000000000000,
+    "create": {
+      "tx_hash": "0xeb074ef46c165aadd140687e033280d38a6ea46d98733e35b3efbe1162839c6e",
+      "gas_used": 136227
+    },
+    "donations": [
+      {
+        "tx_hash": "0x02d6d1e9a150a7998fde48961a7c61617c328709b89dc59cbd56cc1ac9f5f49a",
+        "gas_used": 95673
+      },
+      {
+        "tx_hash": "0x3fd8d83007714843f3dca87100d9c66fcadc90e5d945801bee56fbc78a3c9cfc",
+        "gas_used": 61473
+      }
+    ],
+    "oracle": {
+      "campaign_id": "C005",
+      "mode": "live",
+      "risk_score": 2,
+      "api_ms": 316.842,
+      "api_process_ms": 273.1,
+      "tx_confirm_ms": 13.205,
+      "total_oracle_ms": 378.35,
+      "gas_used": 101838,
+      "tx_hash": "0x06ea6cf274b93d661530c4b82a7a4a993bf3c9ae5111350f5b73feee39f1667b"
+    },
+    "withdraw": {
+      "tx_hash": "0x9a4c78fe923a957bf52daf77e2b4ad791db8f228fa4d84288907347bc5e1a59a",
+      "gas_used": 45442
+    },
+    "escrow_after_wei": 0
+  },
+  {
+    "campaign_id": "C179",
+    "scenario": "scammer",
+    "cv_score": 24,
+    "api_score": 80,
+    "status": "KYC_REQUIRED",
+    "goal_wei": 95000000000000000000,
+    "create": {
+      "tx_hash": "0x8e1dec39926ff79d7b96f5e3eb3a40a1fccbe06caf96cc707ff463a7c9538e28",
+      "gas_used": 136227
+    },
+    "donations": [
+      {
+        "tx_hash": "0x21e01725afda009f425d4229ddb71ac198543e2766db93a10f34effe406c7972",
+        "gas_used": 95673
+      },
+      {
+        "tx_hash": "0x3d0b0fbb28c898894320acc0d08e137618aecc1979f69a4bc61065482fe45ccf",
+        "gas_used": 61473
+      }
+    ],
+    "oracle": {
+      "campaign_id": "C179",
+      "mode": "live",
+      "risk_score": 80,
+      "api_ms": 139.626,
+      "api_process_ms": 130.3,
+      "tx_confirm_ms": 22.029,
+      "total_oracle_ms": 220.859,
+      "gas_used": 105540,
+      "tx_hash": "0x0ac1212cc2d602d331fbda5fcb48bf30dba7906ed16c9b1ea657e0c99b4e59ee"
+    },
+    "risk_event": "KYCRequired",
+    "withdraw": {
+      "tx_hash": "0xcb56473e57bc345c1e10772449646c3dc7bb974ce43a633099f5fd60581a8be7",
+      "gas_used": 45442
+    },
+    "escrow_after_wei": 0
+  },
+  {
+    "campaign_id": "C019",
+    "scenario": "wash_trading",
+    "cv_score": 100,
+    "api_score": 100,
+    "status": "FROZEN",
+    "goal_wei": 116000000000000000000,
+    "create": {
+      "tx_hash": "0x5879241a617723bfeac59e34a080f9dd7eae771c0aa0c3739280c7f351730dfc",
+      "gas_used": 136227
+    },
+    "donations": [
+      {
+        "tx_hash": "0xfc46fd504b1892414edf93b0de1f9883544c3aa2b7109c16a7ee46dcb40ee7e3",
+        "gas_used": 95673
+      },
+      {
+        "tx_hash": "0xbf24680c25cb09ee9228a9cb002a99a4a45b781a1f2b9ef503ac7e6bae5fb55b",
+        "gas_used": 61473
+      }
+    ],
+    "oracle": {
+      "campaign_id": "C019",
+      "mode": "live",
+      "risk_score": 100,
+      "api_ms": 102.924,
+      "api_process_ms": 93.7,
+      "tx_confirm_ms": 27.933,
+      "total_oracle_ms": 180.219,
+      "gas_used": 113886,
+      "tx_hash": "0xe33ba72012460a4822d1003f2f520a2bfdff44bd0230f1404c12bb7520020d02"
+    },
+    "risk_event": "ScamAlert",
+    "withdraw": "REVERT: Campaign frozen due to high risk",
+    "refunds": [
+      {
+        "tx_hash": "0x356e845b7fe5634c903f45d6be3a8d080ab5bbf8375cf044fd0dffb089484b54",
+        "gas_used": 39348
+      },
+      {
+        "tx_hash": "0x31aab2ba5d33e6a13189bb379fce1d6a56ada966d9551f528a664c86a493e7d4",
+        "gas_used": 35319
+      }
+    ],
+    "escrow_after_wei": 0
+  }
+]
