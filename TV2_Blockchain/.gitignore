@@ -1,0 +1,9 @@
+node_modules/
+artifacts/
+cache/
+typechain-types/
+types/
+.venv/
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,20 @@
+{
+  "name": "crowdtrust-blockchain",
+  "version": "1.0.0",
+  "description": "CrowdTrust TV2 blockchain and oracle",
+  "private": true,
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
+    "hardhat": "^3.23.0"
+  }
+}
